@@ -1,25 +1,29 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import MainPageComponent from './components/MainPage/MainPageComponent';
+import NotFound from './components/NotFound';
+import Navbar from "./components/NavbarComponent";
+import TestPageComponent from "./components/TestPageComponent";
+import OSBBRulesComponent from "./components/OSBBRulesComponent";
+import SpecialistCatalogComponent from "./components/SpecialistsCatalogPage/SpecialistCatalogComponent";
+import SpecialistPageComponent from "./components/SpecialistPage/SpecialistPageComponent";
+import Register from "./components/Register/RegisterComponent";
+import Login from "./components/Register/LoginComponent";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
-}
+const App = () => (
+    <BrowserRouter>
+        <Navbar />
+        <Routes>
+            <Route path="/" element={<MainPageComponent />} />
+            <Route path="/activity" element={<TestPageComponent />} />
+            <Route path="/self-help-courses" element={<OSBBRulesComponent />} />
+            <Route path="/specialist-catalog" element={<SpecialistCatalogComponent />} />
+            <Route path="/specialist/:id" element={<SpecialistPageComponent />} />
+            <Route path="/register" element={<Register />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="*" element={<NotFound />} />
+        </Routes>
+    </BrowserRouter>
+);
 
 export default App;
