@@ -17,7 +17,6 @@ const SpecialistPage = () => {
 
         const fetchData = async () => {
             try {
-                // Твоє нове посилання на Render
                 const response = await fetch('https://soul-talk-api.onrender.com/specialists/');
                 if (!response.ok) throw new Error('Помилка завантаження спеціалістів');
 

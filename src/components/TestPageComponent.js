@@ -28,7 +28,7 @@ const TestPage = () => {
         }, {});
 
         try {
-            const response = await fetch("http://localhost:3001/submit-test", {
+            const response = await fetch("https://soul-talk-api.onrender.com/submit-test", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",

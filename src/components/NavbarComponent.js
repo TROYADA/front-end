@@ -1,4 +1,3 @@
-// Navbar.js
 import React from "react";
 import { Nav, Logo, NavLinks, NavLink, Wrapper, LogoWrapper, NavLinksWrapper, LogoImage, SocialIcons } from "./styled/NavbarStyled";
 import { FaFacebook, FaInstagram, FaYoutube } from "react-icons/fa"; // Для іконок соціальних мереж
