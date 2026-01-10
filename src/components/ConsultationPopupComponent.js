@@ -108,7 +108,7 @@ const ConsultationPopup = ({ onClose, specialist }) => {
         };
 
         try {
-            const response = await fetch('http://localhost:3001/add-appointment', {
+            const response = await fetch('https://soul-talk-api.onrender.com/add-appointment', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(payload),
